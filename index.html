@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120c18">
+<title>Just in Tomb</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="roomLabel">JUST IN TOMB</div>
+    <div id="clockWrap"><span id="clock" role="timer" aria-label="Time left">12:00</span></div>
+    <button id="pauseBtn" class="btn iconbtn" type="button" aria-label="Pause">II</button>
+    <button id="muteBtn" class="btn iconbtn" type="button" aria-label="Sound on or off">♪</button>
+  </header>
+  <div id="sceneWrap">
+    <canvas id="scene" width="160" height="72" aria-label="The temple room. Tap where the explorer should walk."></canvas>
+    <div id="toast" aria-live="polite"></div>
+  </div>
+  <main id="panel"></main>
+  <div id="overlay" hidden></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

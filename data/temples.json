@@ -1,0 +1,120 @@
+{
+  "_note": "Temples in unlock order. Escaping one (on any difficulty) unlocks the next. twist is one of: none, monkey, ice, vents, swim. decor is one of: sun, vines, icicles, lava, sea. collapse is one of: water, vines, frost, lava, dark. music.tune is one of: sun, jungle, ice, volcano, sunken; drive 0-4 is how busy the music starts. Riddles themed to a temple live in riddles.json under temples.<id>.",
+  "temples": [
+    {
+      "id": "sun",
+      "name": "Temple of the Sun",
+      "twist": "none",
+      "twistText": "No tricks. Just you and the clock.",
+      "decor": "sun",
+      "collapse": "water",
+      "music": { "tune": "sun", "transpose": 0, "bpmStart": 104, "bpmEnd": 184, "drive": 0, "wave": "square" },
+      "palette": {
+        "wall": "#c8a060", "wallDark": "#a87840",
+        "trim": "#e8c860", "trimDark": "#805820",
+        "pillar": "#d8b878", "pillarDark": "#987040",
+        "floor": "#806040", "floorLight": "#b08858", "floorDark": "#5c4028",
+        "door": "#788898", "doorDark": "#485868",
+        "stone": "#989088", "stoneDark": "#686058",
+        "tablet": "#f0e8c8", "ink": "#402818", "ok": "#58c858",
+        "flame": "#f88020", "flameHot": "#f8e060",
+        "pit": "#180c10",
+        "rock": "#807870", "rockDark": "#585048", "rockLight": "#a8a098",
+        "dust": "#e8dcc0", "gold": "#f8d038", "goldDark": "#a87808", "shadow": "#5c4028",
+        "accent": "#f8d038", "accentDark": "#a87808", "liquid": "#3878c8", "liquidLight": "#a8d8f8"
+      }
+    },
+    {
+      "id": "jungle",
+      "name": "The Jungle Temple",
+      "twist": "monkey",
+      "twistText": "A cheeky monkey steals a key or a tile. Tap it to get it back!",
+      "decor": "vines",
+      "collapse": "vines",
+      "music": { "tune": "jungle", "transpose": 2, "bpmStart": 110, "bpmEnd": 190, "drive": 1, "wave": "square" },
+      "palette": {
+        "wall": "#6a8a50", "wallDark": "#4c6a3a",
+        "trim": "#c8b060", "trimDark": "#5a4a20",
+        "pillar": "#8aa068", "pillarDark": "#58703c",
+        "floor": "#5a4a30", "floorLight": "#8a7448", "floorDark": "#3c3020",
+        "door": "#7a6a58", "doorDark": "#4a3e30",
+        "stone": "#8a9080", "stoneDark": "#5c6054",
+        "tablet": "#e8f0c8", "ink": "#283818", "ok": "#58c858",
+        "flame": "#f88020", "flameHot": "#f8e060",
+        "pit": "#0c140c",
+        "rock": "#707860", "rockDark": "#4a5040", "rockLight": "#98a088",
+        "dust": "#d8e0b8", "gold": "#f8d038", "goldDark": "#a87808", "shadow": "#3c3020",
+        "accent": "#38a038", "accentDark": "#1c6024", "liquid": "#2c8030", "liquidLight": "#78d070"
+      }
+    },
+    {
+      "id": "ice",
+      "name": "The Ice Temple",
+      "twist": "ice",
+      "twistText": "The floor is slippery. You slide a little past where you point.",
+      "decor": "icicles",
+      "collapse": "frost",
+      "music": { "tune": "ice", "transpose": -2, "bpmStart": 116, "bpmEnd": 196, "drive": 2, "wave": "triangle" },
+      "palette": {
+        "wall": "#88b0d0", "wallDark": "#6088b0",
+        "trim": "#e0f0f8", "trimDark": "#4868a0",
+        "pillar": "#a8cce0", "pillarDark": "#6890b8",
+        "floor": "#5878a8", "floorLight": "#c0e0f0", "floorDark": "#405888",
+        "door": "#506080", "doorDark": "#303c58",
+        "stone": "#90a0b8", "stoneDark": "#607088",
+        "tablet": "#f0f8ff", "ink": "#203050", "ok": "#58c858",
+        "flame": "#60d8f0", "flameHot": "#e8ffff",
+        "pit": "#081020",
+        "rock": "#a0c0d8", "rockDark": "#6888a8", "rockLight": "#e0f0f8",
+        "dust": "#f0f8ff", "gold": "#f8d038", "goldDark": "#a87808", "shadow": "#405888",
+        "accent": "#e8f8ff", "accentDark": "#a0c8e8", "liquid": "#d0e8f8", "liquidLight": "#ffffff"
+      }
+    },
+    {
+      "id": "volcano",
+      "name": "The Volcano Temple",
+      "twist": "vents",
+      "twistText": "Lava vents fire on a beat. Walk through a jet and lose 2 seconds.",
+      "decor": "lava",
+      "collapse": "lava",
+      "music": { "tune": "volcano", "transpose": 0, "bpmStart": 124, "bpmEnd": 204, "drive": 3, "wave": "sawtooth" },
+      "palette": {
+        "wall": "#5a3838", "wallDark": "#3c2424",
+        "trim": "#c86030", "trimDark": "#501810",
+        "pillar": "#704848", "pillarDark": "#482c2c",
+        "floor": "#4a3434", "floorLight": "#786058", "floorDark": "#2a1a1a",
+        "door": "#484048", "doorDark": "#282028",
+        "stone": "#685860", "stoneDark": "#403840",
+        "tablet": "#f0d8c0", "ink": "#401008", "ok": "#58c858",
+        "flame": "#f85020", "flameHot": "#f8e060",
+        "pit": "#100404",
+        "rock": "#584848", "rockDark": "#382828", "rockLight": "#807068",
+        "dust": "#c8a898", "gold": "#f8d038", "goldDark": "#a87808", "shadow": "#2a1a1a",
+        "accent": "#f87820", "accentDark": "#c03010", "liquid": "#e84818", "liquidLight": "#f8d048"
+      }
+    },
+    {
+      "id": "sunken",
+      "name": "The Sunken Temple",
+      "twist": "swim",
+      "twistText": "You swim, and a current pushes you back. Air bubbles give +2 seconds.",
+      "decor": "sea",
+      "collapse": "dark",
+      "music": { "tune": "sunken", "transpose": 3, "bpmStart": 132, "bpmEnd": 212, "drive": 4, "wave": "square" },
+      "palette": {
+        "wall": "#3a6878", "wallDark": "#284c5c",
+        "trim": "#70c0b0", "trimDark": "#1c4048",
+        "pillar": "#508890", "pillarDark": "#2c5864",
+        "floor": "#2c5058", "floorLight": "#58949c", "floorDark": "#183038",
+        "door": "#405060", "doorDark": "#243040",
+        "stone": "#688890", "stoneDark": "#40585c",
+        "tablet": "#d8f8f0", "ink": "#103038", "ok": "#58c858",
+        "flame": "#70f0c0", "flameHot": "#e0fff0",
+        "pit": "#040c14",
+        "rock": "#507078", "rockDark": "#304850", "rockLight": "#80a0a8",
+        "dust": "#c0e8f0", "gold": "#f8d038", "goldDark": "#a87808", "shadow": "#183038",
+        "accent": "#48c890", "accentDark": "#207858", "liquid": "#0c1830", "liquidLight": "#3060a0"
+      }
+    }
+  ]
+}

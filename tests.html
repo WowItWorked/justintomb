@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Just in Tomb - automated checks</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  html, body { height: auto; overflow: auto; user-select: text; -webkit-user-select: text; }
+  /* A phone-width stand-in for the game's puzzle panel (320px wide, same 8px padding). */
+  #stage { position: fixed; top: 0; left: 0; width: 320px; padding: 8px; background: #2a2030; max-height: 100vh; overflow: auto; }
+  #report { margin-left: 336px; padding: 12px; font-weight: 400; font-size: 14px; }
+  #report h1 { font-size: 18px; }
+  .pass { color: #7fe08f; } .fail { color: #ff7070; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="report"><h1>Running checks…</h1></div>
+<script type="module" src="js/tests.js"></script>
+</body>
+</html>
